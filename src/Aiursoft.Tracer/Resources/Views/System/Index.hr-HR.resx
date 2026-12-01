@@ -102,6 +102,9 @@
   <data name="Path" xml:space="preserve">
     <value>Putanja</value>
   </data>
+  <data name="Pending: {0}" xml:space="preserve">
+    <value>Zaprečeno: {0}</value>
+  </data>
   <data name="Process Architecture" xml:space="preserve">
     <value>Arhitektura procesa</value>
   </data>
