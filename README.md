@@ -87,7 +87,7 @@ The application defaults are defined in [`src/Aiursoft.Tracer/appsettings.json`]
     "AllowCache": "True",
 
     "DbType": "Sqlite",
-    "DefaultConnection": "DataSource=app.db;Cache=Shared"
+    "DefaultConnection": "DataSource=app.db"
 
     // sudo docker run -d --name db -e MYSQL_RANDOM_ROOT_PASSWORD=true -e MYSQL_DATABASE=template -e MYSQL_USER=template -e MYSQL_PASSWORD=template_password -p 3306:3306 hub.aiursoft.com/mysql
     //"DbType": "MySql",
