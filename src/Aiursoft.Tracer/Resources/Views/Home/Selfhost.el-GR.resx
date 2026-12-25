@@ -28,7 +28,7 @@
     <value>Παντού</value>
   </data>
   <data name="Container Context" xml:space="preserve">
-    <value>Περιεχόμενο Δοχείου</value>
+    <value>Πλαίσιο Κοντέινερ</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Συνεισφέρετε</value>
@@ -118,4 +118,25 @@
     <value>και η προεπιλεγμένη κωδικός πρόσβασης είναι:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Ανάπτυξη&lt;/strong&gt; οπουδήποτε</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Το προεπιλεγμένο όνομα χρήστη είναι &lt;code&gt;admin&lt;/code&gt; και ο προεπιλεγμένος κωδικός πρόσβασης είναι &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Εικόνα</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Θύρες</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Διαδρομή εκτελέσιμων</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Διαδρομή δεδομένων</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Διαδρομή ρυθμίσεων</value>
+  </data>
 </root>

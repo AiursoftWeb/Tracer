@@ -22,7 +22,7 @@
     <value>О Tracer</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
-    <value>Всегда создавайте личную форк перед отправкой пул-реквестов.</value>
+    <value>Всегда создавайте личный форк перед отправкой пул-реквестов.</value>
   </data>
   <data name="Anywhere" xml:space="preserve">
     <value>Где угодно</value>
@@ -118,4 +118,25 @@
     <value>и пароль по умолчанию:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Развёртывание&lt;/strong&gt; где угодно</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Имя пользователя по умолчанию: &lt;code&gt;admin&lt;/code&gt;, пароль по умолчанию: &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Образ</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Порты</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Путь к бинарным файлам</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Путь к данным</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Путь к конфигурации</value>
+  </data>
 </root>

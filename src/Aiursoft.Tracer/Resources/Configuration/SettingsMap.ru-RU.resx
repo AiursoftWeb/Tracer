@@ -22,7 +22,7 @@
     <value>Разрешить пользователю изменять никнейм</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Позволить пользователям изменять свой ник в странице управления профилем.</value>
+    <value>Позволить пользователям изменять свой ник на странице управления профилем.</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
     <value>URL домашней страницы бренда</value>

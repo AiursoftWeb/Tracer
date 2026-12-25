@@ -160,7 +160,7 @@
     <value>แม่แบบ</value>
   </data>
   <data name="Tester" xml:space="preserve">
-    <value>ผู้ทดสอบ</value>
+    <value>เครื่องมือทดสอบ</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>ไม่ได้รับอนุญาต</value>

@@ -31,7 +31,7 @@
     <value>विवरण</value>
   </data>
   <data name="Is Configured" xml:space="preserve">
-    <value>समाajit है</value>
+    <value>कॉन्फ़िगर किया गया है</value>
   </data>
   <data name="Is Overridden By Config" xml:space="preserve">
     <value>कॉन्फ़िग द्वारा अधिलेखित है</value>

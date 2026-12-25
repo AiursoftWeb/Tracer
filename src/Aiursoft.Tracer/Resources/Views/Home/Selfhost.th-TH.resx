@@ -112,10 +112,31 @@
     <value>เยี่ยมชม http://localhost:5000</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>เราสนใจฟีดแบ็กของคุณ! คุณสามารถส่งคำแนะนำหรือคำขอดาวน์โหง่คุณลักษณะผ่านตัวติดตามปัญหาได้</value>
+    <value>เราสนใจฟีดแบ็กของคุณ! คุณสามารถส่งคำแนะนำหรือคำขอฟีเจอร์ผ่านตัวติดตามปัญหาได้</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>และรหัสผ่านเริ่มต้นคือ:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;ติดตั้ง&lt;/strong&gt;ได้ทุกที่</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>ชื่อผู้ใช้เริ่มต้นคือ &lt;code&gt;admin&lt;/code&gt; และรหัสผ่านเริ่มต้นคือ &lt;code&gt;admin123&lt;/code&gt;</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>อิมเมจ</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>พอร์ต</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>เส้นทางไบนารี</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>เส้นทางข้อมูล</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>เส้นทางการตั้งค่า</value>
+  </data>
 </root>

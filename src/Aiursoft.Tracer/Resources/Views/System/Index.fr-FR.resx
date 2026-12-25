@@ -52,7 +52,7 @@
     <value>Migrations de base de données</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Nombre de tables de la base de données</value>
+    <value>Nombre de lignes par table</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Répertoire</value>
@@ -163,7 +163,7 @@
     <value>Table</value>
   </data>
   <data name="This will gracefully shut down the application. A process manager is expected to restart it." xml:space="preserve">
-    <value>Cela arrêtera l&apos;application de manière gracieuse. Un gestionnaire de processus est censé la redémarrer.</value>
+    <value>Cela arrêtera l&apos;application proprement. Un gestionnaire de processus est censé la redémarrer.</value>
   </data>
   <data name="Thread Count" xml:space="preserve">
     <value>Nombre de threads</value>

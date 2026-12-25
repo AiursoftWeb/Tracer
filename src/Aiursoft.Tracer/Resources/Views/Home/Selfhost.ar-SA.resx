@@ -118,4 +118,25 @@
     <value>وكلمة المرور الافتراضية هي:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;انشر&lt;/strong&gt; في أي مكان</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>اسم المستخدم الافتراضي هو &lt;code&gt;admin&lt;/code&gt;، وكلمة المرور الافتراضية هي &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>الصورة</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>المنافذ</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>مسار الملفات التنفيذية</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>مسار البيانات</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>مسار الإعدادات</value>
+  </data>
 </root>

@@ -49,7 +49,7 @@
     <value>يُتيح عرض لوحة تحكم المهام الخلفية وإدارة المهام.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>يُمكّن من عرض قائمة جميع الصلاحيات وتخصيصاتها للدورات والمستخدمين.</value>
+    <value>يُمكّن من عرض قائمة جميع الصلاحيات وتخصيصاتها للأدوار والمستخدمين.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>يسمح بعرض قائمة جميع المستخدمين.</value>
@@ -82,7 +82,7 @@
     <value>يمنح الإذن بإعادة تشغيل نسخة التطبيق. قد يتسبب ذلك في انقطاعات في التوفر ولكن سيتم إعادة تحميل جميع الإعدادات والذاكرة المؤقتة.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
-    <value>إدارة الإعدادات العالمية</value>
+    <value>إدارة الإعدادات العامة</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
     <value>عرض الصلاحيات</value>

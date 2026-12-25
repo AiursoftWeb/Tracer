@@ -22,22 +22,22 @@
     <value>，來自</value>
   </data>
   <data name="0 MB/s" xml:space="preserve">
-    <value>0 MB/秒</value>
+    <value>0 MB/s</value>
   </data>
   <data name="0 Mbps" xml:space="preserve">
     <value>0 Mbps</value>
   </data>
   <data name="A built-in Role-Based Access Control (RBAC) system for fine-grained permission management." xml:space="preserve">
-    <value>內建嘅角色存取控制（RBAC）系統，用於精細嘅權限管理。</value>
+    <value>內建基於角色的存取控制（RBAC）系統，用於精細的權限管理。</value>
   </data>
   <data name="A complete solution for user authentication and profile management right out of the box." xml:space="preserve">
-    <value>一個完整嘅用戶驗證同檔案管理解決方案，開箱即用。</value>
+    <value>開箱即用的完整用戶驗證及個人檔案管理解決方案。</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
-    <value>完全響應式佈局，喺桌面同流動裝置上都睇落好靚。</value>
+    <value>完全響應式佈局，在桌面及流動裝置上均呈現出色效果。</value>
   </data>
   <data name="A modern, feature-rich, and highly extensible foundation for your next web application." xml:space="preserve">
-    <value>一個現代化、功能豐富且高度可擴展嘅基礎，為您嘅下一個網頁應用程式提供強大支援。</value>
+    <value>一個現代化、功能豐富且高度可擴展的基礎，為您的下一個網頁應用程式提供強大支援。</value>
   </data>
   <data name="AI-Powered Translations" xml:space="preserve">
     <value>人工智能驅動翻譯</value>
@@ -46,10 +46,10 @@
     <value>使用 Aiursoft 模板成就更多</value>
   </data>
   <data name="Aiursoft Template is our definitive choice for enterprise projects! It&apos;s built for developers and is lightweight yet powerful. We can skip all the boilerplate for authentication and user management." xml:space="preserve">
-    <value>Aiursoft Template 係我哋企業項目嘅不二之選！佢專為開發者打造，輕量之餘功能強大。我哋可以跳過所有驗證同用戶管理嘅樣板代碼。</value>
+    <value>Aiursoft Template 是我們企業項目的首選！它專為開發者打造，輕量且功能強大。我們可以省去所有驗證與用戶管理的樣板程式碼。</value>
   </data>
   <data name="Aiursoft Tracer is a simple network quality testing app. Helps testing the connection speed between you and the server." xml:space="preserve">
-    <value>Aiursoft Tracer 係一個簡單嘅網絡質量測試應用程式。幫你測試你同伺服器之間嘅連接速度。</value>
+    <value>Aiursoft Tracer 是一個簡潔的網絡品質測試應用程式，協助您測試與伺服器之間的連線速度。</value>
   </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並可隨時透過構造函數注入使用。</value>
@@ -64,7 +64,7 @@
     <value>自動依賴注入</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages for global reach." xml:space="preserve">
-    <value>自動化、人工智能驅動嘅翻譯，支援 28 種語言，助您拓展全球市場。</value>
+    <value>自動化、人工智能驅動的翻譯，支援 28 種語言，助您拓展全球市場。</value>
   </data>
   <data name="Bandwidth" xml:space="preserve">
     <value>頻寬</value>
@@ -160,7 +160,7 @@
     <value>常見問題</value>
   </data>
   <data name="Gap between server events. Target: ~100ms." xml:space="preserve">
-    <value>伺服器事件之間嘅間隔。目標：約100ms。</value>
+    <value>伺服器事件之間的時間間隔。目標：約 100ms。</value>
   </data>
   <data name="Go to dashboard" xml:space="preserve">
     <value>前往控制台</value>
@@ -172,10 +172,10 @@
     <value>你好世界！</value>
   </data>
   <data name="Here are some of the answers you might be looking for." xml:space="preserve">
-    <value>以下係一啲你可能想搵嘅答案。</value>
+    <value>以下是一些您可能正在尋找的答案。</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>等我哋社群嘅開發者同你分享下。</value>
+    <value>看看我們社群的開發者如何評價。</value>
   </data>
   <data name="Hola!" xml:space="preserve">
     <value>你好！</value>
@@ -190,19 +190,19 @@
     <value>閒置</value>
   </data>
   <data name="Includes extensive documentation and practical examples to get you started quickly." xml:space="preserve">
-    <value>包含豐富嘅文檔同實用例子，讓你快速上手。</value>
+    <value>包含豐富的文件與實用範例，讓您快速上手。</value>
   </data>
   <data name="Integrated File Management" xml:space="preserve">
     <value>整合式檔案管理</value>
   </data>
   <data name="Is it free to use Aiursoft Template?" xml:space="preserve">
-    <value>使用 Aiursoft Template 係咪免費㗎？</value>
+    <value>使用 Aiursoft Template 是否免費？</value>
   </data>
   <data name="Join Discussions" xml:space="preserve">
     <value>參與討論</value>
   </data>
   <data name="Join our community and start building today!" xml:space="preserve">
-    <value>加入我哋嘅社群，立即開始構建！</value>
+    <value>加入我們的社群，立即開始建置！</value>
   </data>
   <data name="Log filter (MB/s)" xml:space="preserve">
     <value>記錄篩選器 (MB/s)</value>
@@ -271,7 +271,7 @@
     <value>伺服器時間：</value>
   </data>
   <data name="Smart dark mode that automatically adapts to the user&apos;s system settings." xml:space="preserve">
-    <value>智能深色模式，會自動適應使用者嘅系統設定。</value>
+    <value>智能深色模式，會自動適應使用者的系統設定。</value>
   </data>
   <data name="Speed (MB/s)" xml:space="preserve">
     <value>速度 (MB/s)</value>
@@ -313,7 +313,7 @@
     <value>這是一個模板項目，我們由此展開探索之旅...</value>
   </data>
   <data name="This number means how much gap time between current server event and last server event. The number should be close to 100ms. More than 120ms or less than 90ms is not proper." xml:space="preserve">
-    <value>此數值表示目前伺服器事件與上一個伺服器事件之間嘅時間間隔。數值應該接近100毫秒。超過120毫秒或少過90毫秒都唔正常。</value>
+    <value>此數值表示目前伺服器事件與上一個伺服器事件之間的時間間隔。數值應接近 100 毫秒，超過 120 毫秒或低於 90 毫秒均屬異常。</value>
   </data>
   <data name="Threads" xml:space="preserve">
     <value>執行緒</value>
@@ -337,7 +337,7 @@
     <value>用法</value>
   </data>
   <data name="Use it as a foundation for your SaaS, a backend for your mobile app, a corporate website, or a personal blog. The possibilities are endless." xml:space="preserve">
-    <value>你可以將佢作為你 SaaS 嘅基礎、流動應用嘅後端、公司網站，或者個人網誌。可能性係無窮無盡嘅。</value>
+    <value>您可以將它作為 SaaS 的基礎、流動應用程式的後端、公司網站或個人網誌。可能性無窮無盡。</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>數值</value>
@@ -352,25 +352,25 @@
     <value>歡迎</value>
   </data>
   <data name="What do I need to get started?" xml:space="preserve">
-    <value>我需要準備啲咩先可以開始？</value>
+    <value>開始前需要準備什麼？</value>
   </data>
   <data name="What our developers say" xml:space="preserve">
-    <value>我哋嘅開發者點樣講</value>
+    <value>開發者的評價</value>
   </data>
   <data name="Why use the Aiursoft Template?" xml:space="preserve">
     <value>點解要用 Aiursoft 模板？</value>
   </data>
   <data name="Yes, Aiursoft Template is completely free and open-source under the MIT License. You can use it for personal and commercial projects without any cost." xml:space="preserve">
-    <value>係嘅，Aiursoft Template 係完全免費同開源嘅，採用 MIT 許可證。你可以用喺個人同商業項目度，唔使畀任何費用。</value>
+    <value>是的，Aiursoft Template 採用 MIT 授權條款，完全免費且開源。您可以免費將其用於個人及商業項目。</value>
   </data>
   <data name="You are connecting as:" xml:space="preserve">
-    <value>你目前嘅連接身份係：</value>
+    <value>您目前的連線身份為：</value>
   </data>
   <data name="You can get community support via GitHub Discussions. Please visit our" xml:space="preserve">
     <value>你可以透過 GitHub Discussions 獲得社群支援。請瀏覽我們的</value>
   </data>
   <data name="You&apos;ll need the .NET 10 SDK, npm and your favorite IDE, like Visual Studio or JetBrains Rider. You can find the full setup guide in our documentation." xml:space="preserve">
-    <value>你需要安裝 .NET 10 SDK、npm 同你鍾意嘅 IDE，例如 Visual Studio 或者 JetBrains Rider。完整嘅設定指南可以喺我哋嘅說明文件度搵到。</value>
+    <value>您需要安裝 .NET 10 SDK、npm 及您偏好的 IDE，例如 Visual Studio 或 JetBrains Rider。完整的設定指南可在我們的說明文件中找到。</value>
   </data>
   <data name="Your browser will download 4 4GB files from our server. From the time it starts and it gets the file, we will help you calculate your network downloading speed. The larger the number, the better your network is." xml:space="preserve">
     <value>你的瀏覽器將會從我們的伺服器下載 4 個 4GB 檔案。我們會根據開始下載到取得檔案的時間，幫你計算網絡下載速度。數字越大，代表你的網絡狀況越好。</value>
@@ -379,7 +379,7 @@
     <value>您的瀏覽器會在您與我們的伺服器之間下載或上傳資料。我們會協助您計算網絡速度。數值越大，代表網絡質素越好。</value>
   </data>
   <data name="Your browser will send server a simple message and get a simple response. This number means the time it costs from request to response. The smaller the number, the better your network is." xml:space="preserve">
-    <value>你的瀏覽器會向伺服器發送一個簡單訊息並接收一個簡單回應。這個數字代表從請求到回應所需的時間。數字愈細，代表你的網絡狀況愈好。</value>
+    <value>你的瀏覽器會向伺服器發送一個簡單訊息並接收一個簡單回應。這個數字代表從請求到回應所需的時間。數字越小，代表您的網絡狀況越好。</value>
   </data>
   <data name="faster" xml:space="preserve">
     <value>更快</value>

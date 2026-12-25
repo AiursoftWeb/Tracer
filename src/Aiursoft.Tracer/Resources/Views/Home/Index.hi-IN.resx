@@ -94,7 +94,7 @@
     <value>कनेक्टेड</value>
   </data>
   <data name="Connecting..." xml:space="preserve">
-    <value>जोड़ रहा है...</value>
+    <value>कनेक्ट हो रहा है...</value>
   </data>
   <data name="Current Gap" xml:space="preserve">
     <value>वर्तमान अंतर</value>

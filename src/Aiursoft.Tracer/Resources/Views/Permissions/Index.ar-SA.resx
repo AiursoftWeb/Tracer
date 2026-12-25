@@ -43,10 +43,10 @@
     <value>تُحدّد الصلاحيات من قبل التطبيق ولا يمكن تعديلها أو حذفها. انقر على صلاحية لعرض الأدوار والمستخدمين الذين يمتلكونها.</value>
   </data>
   <data name="Users with Permission" xml:space="preserve">
-    <value>المستخدمون ذوي الصلاحية</value>
+    <value>المستخدمون ذوو الصلاحية</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>دور(الدور)</value>
+    <value>دور (أدوار)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>مستخدم(ين)</value>

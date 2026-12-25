@@ -46,10 +46,10 @@
     <value>अनुमति वाले उपयोगकर्ता</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>भूमिका(स)</value>
+    <value>भूमिका(एँ)</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>उपयोगकर्ता(स)</value>
+    <value>उपयोगकर्ता</value>
   </data>
 
 </root>

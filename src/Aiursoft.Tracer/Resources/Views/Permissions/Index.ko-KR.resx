@@ -46,10 +46,10 @@
     <value>권한이 부여된 사용자</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>역할(들)</value>
+    <value>역할</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>사용자(들)</value>
+    <value>사용자</value>
   </data>
 
 </root>

@@ -43,7 +43,7 @@
     <value>ชื่องาน</value>
   </data>
   <data name="Last run" xml:space="preserve">
-    <value>最后一次运行</value>
+    <value>รันล่าสุด</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
     <value>ติดตามและจัดการคิวงานหลังบ้านและสถานะการดำเนินงานของพวกเขา</value>
