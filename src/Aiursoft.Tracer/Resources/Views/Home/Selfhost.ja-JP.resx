@@ -40,10 +40,10 @@
     <value>開発と手動実行</value>
   </data>
   <data name="Execute `dotnet run` to run the app." xml:space="preserve">
-    <value>dotnet run` を実行してアプリを起動します。</value>
+    <value>`dotnet run` を実行してアプリを起動します。</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>wwwroot` フォルダで `npm install` を実行します。</value>
+    <value>`wwwroot` フォルダで `npm install` を実行します。</value>
   </data>
   <data name="First, install Docker." xml:space="preserve">
     <value>まず最初に、Dockerをインストールしてください。</value>
@@ -52,7 +52,7 @@
     <value>ライブデモ</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>.sln` ファイルを開きます。</value>
+    <value>`.sln` ファイルを開きます。</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>またはカスタムポートで：</value>
@@ -118,4 +118,25 @@
     <value>およびデフォルトのパスワードは：</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>どこでも&lt;strong&gt;デプロイ&lt;/strong&gt;</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>デフォルトのユーザー名は &lt;code&gt;admin&lt;/code&gt;、デフォルトのパスワードは &lt;code&gt;admin123&lt;/code&gt; です。</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>イメージ</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>ポート</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>バイナリパス</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>データパス</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>設定パス</value>
+  </data>
 </root>

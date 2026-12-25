@@ -130,7 +130,7 @@
     <value>個人檔案</value>
   </data>
   <data name="Profile Settings" xml:space="preserve">
-    <value>檔案設定</value>
+    <value>個人檔案設定</value>
   </data>
   <data name="Register" xml:space="preserve">
     <value>註冊</value>
@@ -160,7 +160,7 @@
     <value>範本</value>
   </data>
   <data name="Tester" xml:space="preserve">
-    <value>測試人員</value>
+    <value>測試工具</value>
   </data>
   <data name="Unauthorized" xml:space="preserve">
     <value>未經授權</value>

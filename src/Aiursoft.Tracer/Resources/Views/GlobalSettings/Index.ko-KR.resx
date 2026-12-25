@@ -34,7 +34,7 @@
     <value>비활성화됨</value>
   </data>
   <data name="Enabled" xml:space="preserve">
-    <value>사용됨</value>
+    <value>활성화됨</value>
   </data>
   <data name="Enter secret" xml:space="preserve">
     <value>비밀 입력</value>

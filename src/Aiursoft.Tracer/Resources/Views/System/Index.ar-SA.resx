@@ -70,7 +70,7 @@
     <value>وضع GC</value>
   </data>
   <data name="Handle Count" xml:space="preserve">
-    <value>عدد المعالجات</value>
+    <value>عدد المقابض</value>
   </data>
   <data name="Header" xml:space="preserve">
     <value>رأس</value>
@@ -121,7 +121,7 @@
     <value>IP البعيد</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>البورت البعيد</value>
+    <value>المنفذ البعيد</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
     <value>رؤوس HTTP للطلب</value>

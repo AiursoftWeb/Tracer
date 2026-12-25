@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτροπή Ρύθμισης Ονόματος Χρήστη</value>
+    <value>Να επιτρέπεται η αλλαγή ψευδωνύμου χρήστη</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
@@ -49,7 +49,7 @@
     <value>Το όνομα της εταιρείας ή του έργου. Π.χ. Aiursoft.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον πόδα της σελίδας. Υποστήριξη jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστήριξη jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Το όνομα του έργου που εμφανίζεται στην εμφάνιση του χρήστη.</value>

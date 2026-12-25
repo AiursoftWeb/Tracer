@@ -22,7 +22,7 @@
     <value>Ενέργειες</value>
   </data>
   <data name="Background Jobs" xml:space="preserve">
-    <value>Δοκιμαστικές Εργασίες</value>
+    <value>Εργασίες Παρασκηνίου</value>
   </data>
   <data name="Cancel" xml:space="preserve">
     <value>Ακύρωση</value>
@@ -88,7 +88,7 @@
     <value>Πρόσφατο Ιστορικό Εκτελέσεων</value>
   </data>
   <data name="Registered Jobs" xml:space="preserve">
-    <value>Κατεγεγραμμένες Εργασίες</value>
+    <value>Καταγεγραμμένες Εργασίες</value>
   </data>
   <data name="Status" xml:space="preserve">
     <value>Κατάσταση</value>

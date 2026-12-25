@@ -97,7 +97,7 @@
     <value>Verbinde...</value>
   </data>
   <data name="Current Gap" xml:space="preserve">
-    <value>Aktuelle Abweichung</value>
+    <value>Aktuelles Intervall</value>
   </data>
   <data name="Current Status" xml:space="preserve">
     <value>Aktueller Status</value>
@@ -217,7 +217,7 @@
     <value>Markdown zu HTML</value>
   </data>
   <data name="Max Gap" xml:space="preserve">
-    <value>Maximale Abweichung</value>
+    <value>Maximales Intervall</value>
   </data>
   <data name="Max Latency" xml:space="preserve">
     <value>Maximale Latenz</value>

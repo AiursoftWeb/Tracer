@@ -46,10 +46,10 @@
     <value>ผู้ใช้ที่มีสิทธิ์</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>บทบาท (บทบาท)</value>
+    <value>บทบาท</value>
   </data>
   <data name="user(s)" xml:space="preserve">
-    <value>ผู้ใช้ (คน)</value>
+    <value>ผู้ใช้</value>
   </data>
 
 </root>

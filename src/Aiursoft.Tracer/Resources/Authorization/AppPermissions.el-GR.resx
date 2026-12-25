@@ -46,7 +46,7 @@
     <value>Επιτρέπει την προβολή πληροφοριών και ρυθμίσεων σε επίπεδο συστήματος.</value>
   </data>
   <data name="Allows viewing the background job dashboard and managing jobs." xml:space="preserve">
-    <value>Επιτρέπει την προβολή του πίνακα ελέγχου των εργασιών στο φόντο και τη διαχείριση των εργασιών.</value>
+    <value>Επιτρέπει την προβολή του πίνακα ελέγχου των εργασιών παρασκηνίου και τη διαχείριση των εργασιών.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
     <value>Επιτρέπει την προβολή της λίστας όλων των δικαιωμάτων και των αντιστοιχίσεών τους σε ρόλους και χρήστες.</value>
@@ -85,7 +85,7 @@
     <value>Διαχείριση Γενικών Ρυθμίσεων</value>
   </data>
   <data name="Read Permissions" xml:space="preserve">
-    <value>Ανάγνωση Επιτροπών</value>
+    <value>Ανάγνωση Δικαιωμάτων</value>
   </data>
   <data name="Read Roles" xml:space="preserve">
     <value>Ανάγνωση Ρόλων</value>
@@ -100,7 +100,7 @@
     <value>Προβολή Εργασιών Παρασκηνίου</value>
   </data>
   <data name="View System Context" xml:space="preserve">
-    <value>Προβολή Συστημικού Περιεχομένου</value>
+    <value>Προβολή Πλαισίου Συστήματος</value>
   </data>
 
 </root>

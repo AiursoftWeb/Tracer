@@ -118,4 +118,25 @@
     <value>y la contraseña predeterminada es:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Desplegar&lt;/strong&gt; en cualquier lugar</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>El nombre de usuario predeterminado es &lt;code&gt;admin&lt;/code&gt; y la contraseña predeterminada es &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Imagen</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Puertos</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Ruta de binarios</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Ruta de datos</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Ruta de configuración</value>
+  </data>
 </root>

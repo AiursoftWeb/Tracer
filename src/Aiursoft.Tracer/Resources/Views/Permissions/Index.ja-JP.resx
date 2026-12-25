@@ -46,7 +46,7 @@
     <value>権限を持つユーザー</value>
   </data>
   <data name="role(s)" xml:space="preserve">
-    <value>ロール(s)</value>
+    <value>ロール</value>
   </data>
   <data name="user(s)" xml:space="preserve">
     <value>ユーザー</value>

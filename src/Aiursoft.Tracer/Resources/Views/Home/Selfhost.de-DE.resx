@@ -118,4 +118,25 @@
     <value>und das Standard-Passwort lautet:</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>Überall &lt;strong&gt;bereitstellen&lt;/strong&gt;</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Der Standardbenutzername ist &lt;code&gt;admin&lt;/code&gt; und das Standardpasswort ist &lt;code&gt;admin123&lt;/code&gt;.</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>Image</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Ports</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Binärpfad</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Datenpfad</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Konfigurationspfad</value>
+  </data>
 </root>

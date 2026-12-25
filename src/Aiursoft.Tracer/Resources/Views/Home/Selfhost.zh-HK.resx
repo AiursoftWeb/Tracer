@@ -91,19 +91,19 @@
     <value>自行託管</value>
   </data>
   <data name="That will start a web server at http://localhost:5000 and you can test the app." xml:space="preserve">
-    <value>咁樣就會喺 http://localhost:5000 啟動一個網頁伺服器，你可以測試個應用程式。</value>
+    <value>這將在 http://localhost:5000 啟動一個網頁伺服器，您可以隨即測試此應用程式。</value>
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>預設使用者名稱是：</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
-    <value>以下腳本將會喺你嘅 Ubuntu 伺服器上安裝/更新呢個應用程式。支援 Ubuntu 25.04。</value>
+    <value>以下指令碼將在您的 Ubuntu 伺服器上安裝或更新此應用程式。支援 Ubuntu 25.04。</value>
   </data>
   <data name="Then run the following commands in a Linux shell:" xml:space="preserve">
-    <value>然後喺 Linux shell 入面執行以下命令：</value>
+    <value>然後在 Linux Shell 中執行以下命令：</value>
   </data>
   <data name="Tracer is a simple network speed test app. Deploy this on your server, open Tracer in your browser, and test the speed between you and your server instantly." xml:space="preserve">
-    <value>Tracer 係一個簡單嘅網絡速度測試應用程式。將佢部署喺你嘅伺服器上，喺瀏覽器打開 Tracer，即刻測試你同伺服器之間嘅速度。</value>
+    <value>Tracer 是一個簡潔的網絡測速應用程式。將它部署於您的伺服器上，在瀏覽器中開啟 Tracer，即可即時測試您與伺服器之間的速度。</value>
   </data>
   <data name="Value" xml:space="preserve">
     <value>數值</value>
@@ -112,10 +112,31 @@
     <value>請瀏覽 http://localhost:5000。</value>
   </data>
   <data name="We&apos;re interested in your feedback! You can submit a suggestion or feature request through the issue tracker." xml:space="preserve">
-    <value>我哋好想聽下你嘅意見！你可以透過問題追蹤系統提交建議或者功能要求。</value>
+    <value>我們非常重視您的意見！您可以透過問題追蹤器提交建議或功能請求。</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
     <value>以及預設密碼為：</value>
   </data>
 
+  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
+  <data name="Image" xml:space="preserve">
+    <value>映像檔</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>執行檔路徑</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>資料路徑</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>設定檔路徑</value>
+  </data>
 </root>

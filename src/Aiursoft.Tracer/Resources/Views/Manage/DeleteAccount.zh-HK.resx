@@ -34,10 +34,10 @@
     <value>刪除帳戶資料</value>
   </data>
   <data name="This action will permanently erase all your data from our servers. This includes your profile, comments, likes, and favorites. This action cannot be undone." xml:space="preserve">
-    <value>此舉將永久刪除我們伺服器上嘅所有資料，包括您嘅個人檔案、留言、讚好同收藏。此操作無法復原。</value>
+    <value>此操作將永久刪除我們伺服器上的所有資料，包括您的個人檔案、留言、讚好及收藏，且無法復原。</value>
   </data>
   <data name="Yes, delete my account" xml:space="preserve">
-    <value>確認，刪除我嘅帳號</value>
+    <value>確認，刪除我的帳戶</value>
   </data>
 
 </root>

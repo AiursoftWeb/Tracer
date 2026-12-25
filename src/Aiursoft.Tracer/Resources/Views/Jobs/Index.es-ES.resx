@@ -49,7 +49,7 @@
     <value>Supervisar y gestionar colas de trabajos en segundo plano y su estado de ejecución.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
-    <value>Supervise y gestiona las colas de trabajos en segundo plano. Inicia manualmente cualquier trabajo registrado o permite que el programador lo ejecute automáticamente.</value>
+    <value>Supervisa y gestiona las colas de trabajos en segundo plano. Inicia manualmente cualquier trabajo registrado o permite que el programador lo ejecute automáticamente.</value>
   </data>
   <data name="Never executed" xml:space="preserve">
     <value>Nunca ejecutado</value>

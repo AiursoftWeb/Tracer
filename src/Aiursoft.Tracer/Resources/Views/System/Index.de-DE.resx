@@ -52,7 +52,7 @@
     <value>Datenbankmigrationen</value>
   </data>
   <data name="Database Table Counts" xml:space="preserve">
-    <value>Anzahl der Datenbanktabellen</value>
+    <value>Zeilenanzahl der Datenbanktabellen</value>
   </data>
   <data name="Directory" xml:space="preserve">
     <value>Verzeichnis</value>
@@ -121,10 +121,10 @@
     <value>Entfernte IP-Adresse</value>
   </data>
   <data name="Remote Port" xml:space="preserve">
-    <value>Remote Port</value>
+    <value>Entfernter Port</value>
   </data>
   <data name="Request HTTP Headers" xml:space="preserve">
-    <value>Angeforderte HTTP-Header</value>
+    <value>HTTP-Header der Anfrage</value>
   </data>
   <data name="Request Properties" xml:space="preserve">
     <value>Anfrageeigenschaften</value>
