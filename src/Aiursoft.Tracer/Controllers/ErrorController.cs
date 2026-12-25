@@ -21,7 +21,7 @@ public class ErrorController : Controller
         var model = new ErrorViewModel(code)
         {
             RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier,
-            ReturnUrl = string.IsNullOrWhiteSpace(returnUrl) ? null : returnUrl
+            ReturnUrl = Url.IsLocalUrl(returnUrl) ? returnUrl : null
         };
 
         return this.StackView(model, viewName: "Error");

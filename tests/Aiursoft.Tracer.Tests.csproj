@@ -23,7 +23,7 @@
     <ProjectReference Include="..\src\Aiursoft.Tracer\Aiursoft.Tracer.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../src/Aiursoft.Tracer/wwwroot/scripts/uploader.js" TargetPath="wwwroot/scripts/uploader.js" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../src/Aiursoft.Tracer/wwwroot/scripts/*.js" TargetPath="wwwroot/scripts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../src/Aiursoft.Tracer/wwwroot/styles/uploader.css" TargetPath="wwwroot/styles/uploader.css" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
