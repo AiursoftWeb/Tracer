@@ -43,7 +43,7 @@
     <value>เรียกใช้คำสั่ง `dotnet run` เพื่อเริ่มต้นแอปพลิเคชัน</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>เรียกใช้คำสั่ง `npm install` ในโฟลเดอร์ `wwwroot</value>
+    <value>เรียกใช้คำสั่ง `npm install` ในโฟลเดอร์ `wwwroot`</value>
   </data>
   <data name="First, install Docker." xml:space="preserve">
     <value>ขั้นแรก ติดตั้ง Docker</value>
@@ -52,7 +52,7 @@
     <value>การสาธิตสด</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>เปิดไฟล์ `.sln</value>
+    <value>เปิดไฟล์ `.sln`</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>หรือระบุพอร์ตที่ต้องการ:</value>

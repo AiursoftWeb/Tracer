@@ -115,7 +115,7 @@
     <value>여러분의 피드백에 관심 있습니다! 이슈 트래커를 통해 제안이나 기능 요청을 제출할 수 있습니다.</value>
   </data>
   <data name="and the default password is:" xml:space="preserve">
-    <value>기본 사용자 이름은: admin이고, 기본 비밀번호는: admin123입니다.</value>
+    <value>기본 비밀번호는:</value>
   </data>
 
   <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">

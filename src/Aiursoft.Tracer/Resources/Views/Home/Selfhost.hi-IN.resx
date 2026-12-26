@@ -43,7 +43,7 @@
     <value>ऐप को चलाने के लिए `dotnet run` कमांड निष्पादित करें।</value>
   </data>
   <data name="Execute `npm install` at `wwwroot` folder." xml:space="preserve">
-    <value>wwwroot` फ़ोल्डर में `npm install` चलाएँ।</value>
+    <value>`wwwroot` फ़ोल्डर में `npm install` चलाएँ।</value>
   </data>
   <data name="First, install Docker." xml:space="preserve">
     <value>सबसे पहले, Docker इंस्टॉल करें।</value>
@@ -52,7 +52,7 @@
     <value>लाइव डेमो</value>
   </data>
   <data name="Open the `.sln` file." xml:space="preserve">
-    <value>.sln` फ़ाइल खोलें।</value>
+    <value>`.sln` फ़ाइल खोलें।</value>
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>या कस्टम पोर्ट के साथ:</value>
