@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="About Tracer" xml:space="preserve">
+      <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
+  </data>
+  <data name="About Tracer" xml:space="preserve">
     <value>關於 Tracer</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
@@ -27,11 +30,20 @@
   <data name="Anywhere" xml:space="preserve">
     <value>任何地方</value>
   </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>執行檔路徑</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>設定檔路徑</value>
+  </data>
   <data name="Container Context" xml:space="preserve">
     <value>容器環境</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>貢獻</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>資料路徑</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>部署</value>
@@ -48,6 +60,9 @@
   <data name="First, install Docker." xml:space="preserve">
     <value>首先，安裝 Docker。</value>
   </data>
+  <data name="Image" xml:space="preserve">
+    <value>映像檔</value>
+  </data>
   <data name="Live Demo" xml:space="preserve">
     <value>即時示範</value>
   </data>
@@ -56,6 +71,9 @@
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>或使用自訂端口：</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>端口</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
     <value>先決條件</value>
@@ -96,6 +114,9 @@
   <data name="The default username is:" xml:space="preserve">
     <value>預設使用者名稱是：</value>
   </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
+  </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>以下指令碼將在您的 Ubuntu 伺服器上安裝或更新此應用程式。支援 Ubuntu 25.04。</value>
   </data>
@@ -118,25 +139,4 @@
     <value>以及預設密碼為：</value>
   </data>
 
-  <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
-    <value>&lt;strong&gt;隨處&lt;/strong&gt;部署</value>
-  </data>
-  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
-    <value>預設使用者名稱為 &lt;code&gt;admin&lt;/code&gt;，預設密碼為 &lt;code&gt;admin123&lt;/code&gt;。</value>
-  </data>
-  <data name="Image" xml:space="preserve">
-    <value>映像檔</value>
-  </data>
-  <data name="Ports" xml:space="preserve">
-    <value>端口</value>
-  </data>
-  <data name="Binary path" xml:space="preserve">
-    <value>執行檔路徑</value>
-  </data>
-  <data name="Data path" xml:space="preserve">
-    <value>資料路徑</value>
-  </data>
-  <data name="Config path" xml:space="preserve">
-    <value>設定檔路徑</value>
-  </data>
 </root>

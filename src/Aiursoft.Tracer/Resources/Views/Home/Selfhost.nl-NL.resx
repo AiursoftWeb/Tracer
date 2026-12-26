@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="About Tracer" xml:space="preserve">
+      <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Deploy&lt;/strong&gt; overal</value>
+  </data>
+  <data name="About Tracer" xml:space="preserve">
     <value>Over Tracer</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
@@ -27,11 +30,20 @@
   <data name="Anywhere" xml:space="preserve">
     <value>Overal</value>
   </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Pad naar binair bestand</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Configuratiepad</value>
+  </data>
   <data name="Container Context" xml:space="preserve">
     <value>Container Context</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Bijdragen</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Data-pad</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>Implementeer</value>
@@ -48,6 +60,9 @@
   <data name="First, install Docker." xml:space="preserve">
     <value>Installeer eerst Docker.</value>
   </data>
+  <data name="Image" xml:space="preserve">
+    <value>Image</value>
+  </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Live Demo</value>
   </data>
@@ -56,6 +71,9 @@
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>Of met een aangepaste poort:</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Poorten</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
     <value>Vereisten</value>
@@ -95,6 +113,9 @@
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>De standaardgebruikersnaam is:</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>De standaardgebruikersnaam is: &lt;code&gt;admin&lt;/code&gt;, en het standaardwachtwoord is: &lt;code&gt;admin123&lt;/code&gt;.</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>Het volgende script installeert/werkt deze app bij op uw Ubuntu-server. Ondersteunt Ubuntu 25.04.</value>
