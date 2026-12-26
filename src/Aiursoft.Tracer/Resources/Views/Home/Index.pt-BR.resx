@@ -316,7 +316,7 @@
     <value>Este número representa o intervalo de tempo entre o evento atual do servidor e o último evento do servidor. O valor deve estar próximo de 100ms. Valores superiores a 120ms ou inferiores a 90ms não são adequados.</value>
   </data>
   <data name="Threads" xml:space="preserve">
-    <value>Fios</value>
+    <value>Threads</value>
   </data>
   <data name="Throughput Chart" xml:space="preserve">
     <value>Gráfico de Vazão</value>
