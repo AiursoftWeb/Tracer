@@ -18,7 +18,10 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="About Tracer" xml:space="preserve">
+      <data name="&lt;strong&gt;Deploy&lt;/strong&gt; Anywhere" xml:space="preserve">
+    <value>&lt;strong&gt;Розгортайте&lt;/strong&gt; будь-де</value>
+  </data>
+  <data name="About Tracer" xml:space="preserve">
     <value>Про Tracer</value>
   </data>
   <data name="Always create a personal fork before submitting PRs." xml:space="preserve">
@@ -27,11 +30,20 @@
   <data name="Anywhere" xml:space="preserve">
     <value>Будь-де</value>
   </data>
+  <data name="Binary path" xml:space="preserve">
+    <value>Шлях до двійкового файлу</value>
+  </data>
+  <data name="Config path" xml:space="preserve">
+    <value>Шлях конфігурації</value>
+  </data>
   <data name="Container Context" xml:space="preserve">
     <value>Контекст контейнера</value>
   </data>
   <data name="Contribute" xml:space="preserve">
     <value>Зробити внесок</value>
+  </data>
+  <data name="Data path" xml:space="preserve">
+    <value>Шлях до даних</value>
   </data>
   <data name="Deploy" xml:space="preserve">
     <value>Розгорнути</value>
@@ -48,6 +60,9 @@
   <data name="First, install Docker." xml:space="preserve">
     <value>Спочатку встановіть Docker.</value>
   </data>
+  <data name="Image" xml:space="preserve">
+    <value>Образ</value>
+  </data>
   <data name="Live Demo" xml:space="preserve">
     <value>Жива Демонстрація</value>
   </data>
@@ -56,6 +71,9 @@
   </data>
   <data name="Or with a custom port:" xml:space="preserve">
     <value>Або з використанням власного порту:</value>
+  </data>
+  <data name="Ports" xml:space="preserve">
+    <value>Порти</value>
   </data>
   <data name="Prerequisites" xml:space="preserve">
     <value>Передумови</value>
@@ -95,6 +113,9 @@
   </data>
   <data name="The default username is:" xml:space="preserve">
     <value>За замовчуванням ім&apos;я користувача:</value>
+  </data>
+  <data name="The default username is: &lt;code&gt;admin&lt;/code&gt;, and the default password is: &lt;code&gt;admin123&lt;/code&gt;." xml:space="preserve">
+    <value>Типовий ім&apos;я користувача: &lt;code&gt;admin&lt;/code&gt;, і типовий пароль: &lt;code&gt;admin123&lt;/code&gt;.</value>
   </data>
   <data name="The following script will install/update this app on your Ubuntu server. Supports Ubuntu 25.04." xml:space="preserve">
     <value>Наступний скрипт встановить/оновить цей додаток на вашому сервері Ubuntu. Підтримується Ubuntu 25.04.</value>
