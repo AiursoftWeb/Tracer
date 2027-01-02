@@ -257,6 +257,36 @@ public class FilesControllerTests : TestBase
         Assert.AreEqual(HttpStatusCode.NotModified, response304.StatusCode);
     }
 
+    [TestMethod]
+    public async Task TestOversizedImageResizeDoesNotUpscaleOrOom()
+    {
+        await LoginAsAdmin();
+        var storage = GetService<StorageService>();
+        var uploadUrl = storage.GetUploadUrl("oom-test", isVault: false);
+
+        using var srcBitmap = new SkiaSharp.SKBitmap(64, 32);
+        using var srcImage = SkiaSharp.SKImage.FromBitmap(srcBitmap);
+        using var srcData = srcImage.Encode(SkiaSharp.SKEncodedImageFormat.Png, 100);
+
+        using var multipart = new MultipartFormDataContent();
+        multipart.Add(new ByteArrayContent(srcData.ToArray()), "file", "tiny.png");
+        var uploadResp = await Http.PostAsync(uploadUrl, multipart);
+        uploadResp.EnsureSuccessStatusCode();
+        var uploadResult = await uploadResp.Content.ReadFromJsonAsync<UploadResult>();
+        Assert.IsNotNull(uploadResult);
+
+        foreach (var query in new[] { "?w=16384&square=true", "?w=16384" })
+        {
+            var resp = await Http.GetAsync($"/download/{uploadResult.Path}{query}");
+            resp.EnsureSuccessStatusCode();
+            var outBytes = await resp.Content.ReadAsByteArrayAsync();
+            using var decoded = SkiaSharp.SKBitmap.Decode(outBytes);
+            Assert.IsNotNull(decoded);
+            Assert.IsLessThanOrEqualTo(SizeCalculator.MaxSize, decoded.Width);
+            Assert.IsLessThanOrEqualTo(SizeCalculator.MaxSize, decoded.Height);
+        }
+    }
+
     private class UploadResult
     {
         public string Path { get; init; } = string.Empty;

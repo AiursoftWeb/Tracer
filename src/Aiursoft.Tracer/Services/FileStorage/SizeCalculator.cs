@@ -9,12 +9,14 @@ namespace Aiursoft.Tracer.Services.FileStorage;
 /// </remarks>
 public static class SizeCalculator
 {
+    public const int MaxSize = 0x800; // 2048
+
     private static IEnumerable<int> GetTwoPowers()
     {
         yield return 0;
 
-        // 16384
-        for (var i = 1; i <= 0x4000; i *= 2)
+        // 2048
+        for (var i = 1; i <= MaxSize; i *= 2)
         {
             yield return i;
         }
@@ -23,14 +25,14 @@ public static class SizeCalculator
     /// <summary>
     /// Calculates the smallest power of two that is greater than or equal to the specified input value.
     /// </summary>
-    /// <param name="input">The input integer for which the smallest greater or equal power of two is to be calculated. Must be less than or equal to 16384.</param>
-    /// <returns>The smallest power of two that is greater than or equal to the input value.</returns>
+    /// <param name="input">The input integer for which the smallest greater or equal power of two is to be calculated. Capped at 2048.</param>
+    /// <returns>The smallest power of two that is greater than or equal to the input value, capped at 2048.</returns>
     /// <exception cref="InvalidOperationException">Thrown when the calculation fails due to unexpected conditions.</exception>
     public static int Ceiling(int input)
     {
-        if (input >= 0x4000)
+        if (input >= MaxSize)
         {
-            return 0x4000;
+            return MaxSize;
         }
 
         foreach (var optional in GetTwoPowers())

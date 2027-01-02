@@ -10,6 +10,7 @@ public class ImageProcessingService(
     FileLockProvider fileLockProvider) : ITransientDependency
 {
     private const long MaxDecodedImagePixels = 100_000_000;
+    private const int MaxOutputDimension = SizeCalculator.MaxSize;
 
     public Task<bool> IsValidImageAsync(IFormFile file)
     {
@@ -265,25 +266,31 @@ public class ImageProcessingService(
         if (targetWidth <= 0 && targetHeight <= 0)
             return source;
 
+        var cappedTargetWidth = targetWidth > 0 ? Math.Min(targetWidth, MaxOutputDimension) : 0;
+        var cappedTargetHeight = targetHeight > 0 ? Math.Min(targetHeight, MaxOutputDimension) : 0;
+
         int finalWidth, finalHeight;
 
-        if (targetWidth <= 0)
+        if (cappedTargetWidth <= 0)
         {
-            var ratio = (float)targetHeight / source.Height;
-            finalWidth = Math.Max(1, (int)(source.Width * ratio));
-            finalHeight = targetHeight;
+            finalHeight = cappedTargetHeight;
+            var ratio = (double)finalHeight / source.Height;
+            finalWidth = Math.Clamp((int)Math.Round(source.Width * ratio), 1, MaxOutputDimension);
         }
-        else if (targetHeight <= 0)
+        else if (cappedTargetHeight <= 0)
         {
-            var ratio = (float)targetWidth / source.Width;
-            finalWidth = targetWidth;
-            finalHeight = Math.Max(1, (int)(source.Height * ratio));
+            finalWidth = cappedTargetWidth;
+            var ratio = (double)finalWidth / source.Width;
+            finalHeight = Math.Clamp((int)Math.Round(source.Height * ratio), 1, MaxOutputDimension);
         }
         else
         {
-            finalWidth = targetWidth;
-            finalHeight = targetHeight;
+            finalWidth = cappedTargetWidth;
+            finalHeight = cappedTargetHeight;
         }
+
+        if (finalWidth == source.Width && finalHeight == source.Height)
+            return source;
 
         var result = new SKBitmap(finalWidth, finalHeight);
         using var canvas = new SKCanvas(result);
@@ -319,8 +326,24 @@ canvas.DrawImage(SKImage.FromBitmap(source),
         // Fall back to PNG if the requested format encoding fails.
         using var data = image.Encode(format, format == SKEncodedImageFormat.Jpeg ? 90 : 100)
             ?? image.Encode(SKEncodedImageFormat.Png, 100);
-        using var stream = File.OpenWrite(path);
-        data.SaveTo(stream);
+        var tempPath = $"{path}.{Guid.NewGuid():N}.tmp";
+        try
+        {
+            using (var stream = new FileStream(tempPath, FileMode.CreateNew, FileAccess.Write, FileShare.None))
+            {
+                data.SaveTo(stream);
+                stream.Flush(flushToDisk: true);
+            }
+
+            File.Move(tempPath, path, overwrite: true);
+        }
+        finally
+        {
+            if (File.Exists(tempPath))
+            {
+                File.Delete(tempPath);
+            }
+        }
     }
 
     private async Task WaitTillFileCanBeReadAsync(string path)
