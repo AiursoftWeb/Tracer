@@ -41,6 +41,8 @@ check_security_baseline "OIDC SaveTokens must remain disabled to prevent oversiz
 check_security_baseline "SQLite Cache=Shared is forbidden in source code." '[Cc]ache[[:space:]]*=[[:space:]]*[Ss]hared' '*.cs' src
 check_security_baseline "SQLite Cache=Shared is forbidden in configuration." '[Cc]ache[[:space:]]*=[[:space:]]*[Ss]hared' '*.json' src
 check_security_baseline "Moq is forbidden in project dependencies." '<PackageReference[^>]*Include="Moq"' '*.csproj' src tests
+check_security_baseline "Inline confirm() event handlers in Razor views are forbidden; use data-confirm with /scripts/confirm.js." '\bon(click|submit|change)[[:space:]]*=[[:space:]]*("[^"]*confirm\(|'\''[^'\'']*confirm\()' '*.cshtml' src
+check_security_baseline "Interpolating @Localizer inside inline DOM event handlers is forbidden; use data-* attributes." '\bon(click|submit|change|input|focus|blur|keyup|keydown)[[:space:]]*=[[:space:]]*("[^"]*@Localizer|'\''[^'\'']*@Localizer)' '*.cshtml' src
 
 if [ "$security_failed" -ne 0 ]; then
     exit 1

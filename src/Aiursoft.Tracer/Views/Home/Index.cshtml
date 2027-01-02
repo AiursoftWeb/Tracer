@@ -262,7 +262,7 @@
                                 <i class="align-middle" data-lucide="more-horizontal"></i>
                             </a>
                             <div class="dropdown-menu dropdown-menu-end">
-                                <a class="dropdown-item" href="#" onclick="document.getElementById('logTable').innerHTML='<tr><th>@Localizer["Time"]</th><th>@Localizer["Trigger"]</th><th>@Localizer["Value"]</th></tr>';">@Localizer["Clear Log"]</a>
+                                <a id="clearLogBtn" class="dropdown-item" href="#" data-col-time="@Localizer["Time"]" data-col-trigger="@Localizer["Trigger"]" data-col-value="@Localizer["Value"]">@Localizer["Clear Log"]</a>
                             </div>
                         </div>
                     </div>
@@ -317,4 +317,18 @@
     </div>
     <script src="~/js/down.js" asp-append-version="true"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
+    <script>
+        document.getElementById('clearLogBtn')?.addEventListener('click', function (e) {
+            e.preventDefault();
+            var table = document.getElementById('logTable');
+            if (!table) return;
+            var tr = document.createElement('tr');
+            [this.dataset.colTime || '', this.dataset.colTrigger || '', this.dataset.colValue || ''].forEach(function (label) {
+                var th = document.createElement('th');
+                th.textContent = label;
+                tr.appendChild(th);
+            });
+            table.replaceChildren(tr);
+        });
+    </script>
 }
